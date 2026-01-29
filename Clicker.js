@@ -4,14 +4,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const scoreEl = document.getElementById("score");
   const clickBtn = document.getElementById("clickBtn");
-
-  if (!scoreEl || !clickBtn) {
-    console.error("Missing HTML elements");
-    return;
-  }
+  const resetBtn = document.getElementById("resetBtn");
 
   clickBtn.addEventListener("click", () => {
     score++;
     scoreEl.textContent = score;
   });
+
+  resetBtn.addEventListener("click", () => {
+    score = 0;
+    scoreEl.textContent = score;
+  });
 });
+
